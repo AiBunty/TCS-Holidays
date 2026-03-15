@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, sans-serif;
+  color: #1e293b;
+  background: #f8f9fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(200, 169, 106, 0.15), transparent 28%),
+    radial-gradient(circle at 90% 0%, rgba(15, 42, 68, 0.14), transparent 24%),
+    #f8f9fb;
+}
+
+.passport-pattern {
+  background-image:
+    linear-gradient(rgba(15, 42, 68, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 42, 68, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@layer components {
+  .container-base {
+    @apply mx-auto max-w-7xl px-6;
+  }
+
+  .section-padding {
+    @apply px-6 py-24;
+  }
+
+  .section-title {
+    @apply font-playfair text-4xl text-brand-navy md:text-[36px];
+  }
+
+  .page-title {
+    @apply font-playfair text-5xl tracking-tight text-brand-navy md:text-6xl;
+  }
+
+  .inner-hero {
+    @apply border-b border-[#d6deea] bg-white/80 py-20;
+  }
+
+  .eyebrow {
+    @apply inline-flex rounded-full border border-brand-navy/20 bg-white px-4 py-2 text-xs uppercase tracking-[0.22em] text-brand-navy;
+  }
+
+  .feature-box {
+    @apply flex items-center gap-3 rounded-2xl border border-[#d6deea] bg-white p-4 text-sm text-slate-600 shadow-sm;
+  }
+
+  .btn-primary {
+    @apply rounded-full bg-[#C8A96A] px-6 py-3 text-sm font-semibold text-white transition duration-300 ease-in-out hover:bg-[#b89a5d];
+  }
+
+  .btn-outline-light {
+    @apply rounded-full border border-white/70 px-6 py-3 text-sm font-semibold text-white transition duration-300 ease-in-out hover:bg-white hover:text-brand-navy;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-[#ccd7e6] bg-white px-4 py-3 text-sm text-slate-700 outline-none transition focus:border-brand-navy;
+  }
+
+  .input-dark {
+    @apply border-white/20 bg-white/10 text-white placeholder:text-slate-300;
+  }
+}
